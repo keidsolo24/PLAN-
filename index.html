@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dotazník a rozhovor BPR</title>
+<meta name="claude:search" content="Stručná stránka pro studenta k bakalářskému projektu o kampani pro basketbalový klub. Nahoře trenérská taktická tabule s plánem práce, pod ní odkaz na hotový Google dotazník s přehledem otázek a otázky do rozhovoru se zástupcem klubu s tlačítky pro kopírování.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f1ea,#15110d);--ink:light-dark(#1b1712,#f3ece2);--mute:light-dark(#6b5f52,#b8ab9a);--wood:light-dark(#d99a55,#6b4423);--wood2:light-dark(#c9853d,#5a381c);--ball:#f26a1b;--card:light-dark(#ffffff,#211b15);--line:light-dark(#e4d9cb,#3a3026);--board:light-dark(#ffffff,#1d2420);--chalk:light-dark(#1b1712,#e9efe9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0 0 .4em;letter-spacing:.01em}
+h2{font-size:clamp(30px,4.5vw,44px)}h3{font-size:22px}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+p{margin:0 0 .8em;max-width:68ch}
+.lead{font-size:18px;color:var(--mute)}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+button:hover{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--ball);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--wood),var(--wood2));color:#1b1209}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(44px,7vw,84px);color:#1b1209}
+.hero .sub{font-size:18px;font-weight:600;margin-bottom:1em}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{background:rgba(255,255,255,.55);border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px}
+.board{background:var(--board);border:10px solid #2a2a2a;border-radius:18px;box-shadow:0 18px 0 rgba(0,0,0,.18);overflow:hidden}
+.board svg{display:block;width:100%;height:auto}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Herní plán: tvoje BPR</h1>
+      <p class="sub">Marketingová kampaň pro ZVVZ USK Praha. Praktická práce na VŠEM, 10–15 stran.</p>
+      <p>Cíl: přivést mladé Pražany (18–30) na domácí zápasy. Hraje se na čtyři čtvrtiny a vyhrává ten, kdo má nejdřív data, a teprve pak text.</p>
+      <div class="meta"><span class="chip">Minimum: 51 bodů</span><span class="chip">Kostra: BPR_USK_Praha_kostra.docx</span></div>
+    </div>
+    <div class="board" aria-label="Taktická tabule se čtyřmi čtvrtinami práce">
+      <svg viewBox="0 0 640 430" role="img">
+        <defs>
+          <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--chalk)"/></marker>
+        </defs>
+        <g fill="none" stroke="var(--chalk)" stroke-width="3" opacity=".35">
+          <rect x="20" y="20" width="600" height="390"/>
+          <rect x="240" y="20" width="160" height="170"/>
+          <circle cx="320" cy="190" r="60"/>
+          <path d="M60 20 V110 A270 270 0 0 0 580 110 V20"/>
+          <path d="M260 410 A60 60 0 0 1 380 410"/>
+        </g>
+        <line x1="290" y1="45" x2="350" y2="45" stroke="var(--chalk)" stroke-width="4"/>
+        <circle cx="320" cy="62" r="13" fill="none" stroke="var(--ball)" stroke-width="4"/>
+        <g fill="none" stroke="var(--chalk)" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#ar)">
+          <path d="M120 350 C170 300 190 280 205 262"/>
+          <path d="M250 250 C330 300 420 300 470 285"/>
+          <path d="M505 245 C520 190 500 160 470 140"/>
+          <path d="M425 120 C390 100 370 85 345 72"/>
+        </g>
+        <g font-family="Anton,Impact,sans-serif" text-anchor="middle">
+          <g><circle cx="95" cy="370" r="28" fill="var(--ball)"/><text x="95" y="380" font-size="26" fill="#fff">1Q</text></g>
+          <g><circle cx="225" cy="240" r="28" fill="var(--chalk)"/><text x="225" y="250" font-size="26" fill="var(--board)">2Q</text></g>
+          <g><circle cx="500" cy="270" r="28" fill="var(--chalk)"/><text x="500" y="280" font-size="26" fill="var(--board)">3Q</text></g>
+          <g><circle cx="450" cy="125" r="28" fill="var(--chalk)"/><text x="450" y="135" font-size="26" fill="var(--board)">4Q</text></g>
+        </g>
+        <g font-family="Inter,sans-serif" font-weight="700" font-size="17" fill="var(--chalk)">
+          <text x="135" y="398">Sběr dat</text>
+          <text x="140" y="215">Výsledky</text>
+          <text x="510" y="325">Kampaň</text>
+          <text x="488" y="95">Dotažení</text>
+        </g>
+        <circle cx="352" cy="96" r="12" fill="var(--ball)"/>
+        <path d="M340 96 H364 M352 84 V108" stroke="#7a2c00" stroke-width="1.6" fill="none"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line);white-space:nowrap}
+nav.scroll a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;padding:8px 12px;border-radius:999px}
+nav.scroll a:hover{background:var(--line)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+</style>
+<nav class="scroll" aria-label="Sekce">
+  <a href="#dotaznik">Dotazník</a><a href="#rozhovor">Rozhovor</a>
+</nav>
+
+<style>
+.list{counter-reset:q;list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}
+.list li{counter-increment:q;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 60px;position:relative}
+.list li::before{content:counter(q);position:absolute;left:14px;top:12px;width:32px;height:32px;border-radius:50%;background:var(--ball);color:#fff;font:400 18px/32px Anton,Impact,sans-serif;text-align:center}
+.list .a{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.list .key{border-color:var(--ball);border-width:2px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px}
+.tip{margin-top:14px;font-size:15px;color:var(--mute)}
+.tip b{color:var(--ink)}
+</style>
+<style>
+.form{margin-top:22px;background:var(--ink);color:var(--bg);border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px;align-items:start}
+.form h3{font-size:28px;color:var(--bg)}
+.form p{color:color-mix(in srgb,var(--bg) 75%,transparent)}
+.form ol{margin:0;padding-left:22px}.form li{margin-bottom:10px}
+.form a{color:var(--ball);font-weight:700}
+.form button{border-color:var(--ball);color:var(--bg)}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ball);color:#fff!important;text-decoration:none}
+.form button:hover{background:var(--ball);color:#fff}
+.form small{display:block;margin-top:12px;color:color-mix(in srgb,var(--bg) 65%,transparent)}
+@media(max-width:820px){.form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="dotaznik">
+  <div class="wrap">
+    <div class="head"><h2>Dotazník</h2><button id="cpQ">Kopírovat otázky</button></div>
+    <p class="lead">Hotový Google formulář s 15 otázkami. Níž je přehled otázek, ať víš, co z nich vypadne do kapitoly 3.</p>
+    <div class="form">
+      <div>
+        <h3>Formulář je hotový</h3>
+        <p>Všech 15 otázek už je v Google formuláři. Stačí poslat odkaz lidem a odpovědi se sypou na jedno místo.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:6px">
+          <a class="go" href="https://docs.google.com/forms/d/e/1FAIpQLScQuRhUV4Vwdaoa24OgGOU93oOb8Bi4Jrd1u6q-qW0_I6SzVw/viewform">Otevřít formulář</a>
+          <button id="cpS">Kopírovat odkaz</button>
+        </div>
+        <code id="furl" style="display:block;overflow-wrap:anywhere;margin-top:12px;font-size:13px;color:color-mix(in srgb,var(--bg) 70%,transparent)">https://docs.google.com/forms/d/e/1FAIpQLScQuRhUV4Vwdaoa24OgGOU93oOb8Bi4Jrd1u6q-qW0_I6SzVw/viewform</code>
+      </div>
+      <ol>
+        <li><b>Rozešli odkaz:</b> basketbalové skupiny, tým, škola, Instagram story, kamarádi. K odkazu připiš jednu větu, že jde o školní projekt a zabere to 3 minuty.</li>
+        <li><b>Sbírej 7–10 dní.</b> Cíl je minimálně 50 odpovědí, ideálně 80–100. V půlce připomeň story.</li>
+        <li><b>Hlídej první otázku.</b> Pro kampaň jsou podstatní lidé 18–30 z Prahy. Ostatní odpovědi v práci uveď zvlášť nebo je vyřaď a napiš proč.</li>
+        <li><b>Po uzavření:</b> karta Odpovědi → screenshoty grafů do Přílohy 2 a data do tabulek v kapitole 3.</li>
+      </ol>
+    </div>
+    <ol class="list" id="qList"></ol>
+    <p class="tip"><b>Oranžově orámované otázky jsou nejdůležitější</b>, protože z nich se staví celá kampaň. Do Přílohy 2 patří screenshoty grafů z karty Odpovědi.</p>
+  </div>
+</section>
+
+<style>
+.alt{background:color-mix(in srgb,var(--wood) 22%,var(--bg))}
+</style>
+<section class="band alt" id="rozhovor">
+  <div class="wrap">
+    <div class="head"><h2>Rozhovor s klubem</h2><button id="cpR">Kopírovat otázky</button></div>
+    <p class="lead">Nejdřív se zeptej, jestli smíš rozhovor použít a jestli můžeš uvést jméno, nebo jen funkci. Zápis půjde do Přílohy 3.</p>
+    <ol class="list" id="rList"></ol>
+    <p class="tip"><b>Když klub nějaké číslo nedá</b>, napiš to do práce tak, jak to je, a vycházej z veřejných dat. Nic si nedopočítávej.</p>
+  </div>
+</section>
+
+<style>
+footer{background:var(--ink);color:var(--bg);text-align:center}
+footer p{margin:0 auto;max-width:none}
+footer .k{font-family:Anton,Impact,sans-serif;font-size:28px;letter-spacing:.04em;margin-bottom:6px}
+</style>
+<footer class="band">
+  <div class="k">KEID</div>
+</footer>
+
+<script>
+{
+const Q=[
+ ["Kolik ti je let?","méně než 18 / 18–22 / 23–26 / 27–30 / více než 30"],
+ ["Jsi…","muž / žena / nechci uvádět"],
+ ["Žiješ nebo studuješ v Praze?","ano / ne"],
+ ["Jaký máš vztah k basketbalu?","hraju / hrál(a) jsem / jen sleduju / nezajímá mě"],
+ ["Byl(a) jsi někdy živě na basketbalovém zápase?","ano / ne"],
+ ["Znáš klub ZVVZ USK Praha (ženský basketbal)?","ano, dobře / slyšel(a) jsem / neznám"],
+ ["Víš, že USK hraje Evropskou ligu (EuroLeague Women)?","ano / ne"],
+ ["Byl(a) jsi někdy na zápase USK?","ano, víckrát / jednou / nikdy"],
+ ["Proč jsi na zápas USK nešel/nešla (nebo nechodíš častěji)?","více odpovědí: nevěděl(a) jsem o zápasech / nemám s kým / cena / termín / daleko / ženský basket mě neláká / jiné",1],
+ ["Kde se nejčastěji dozvídáš o sportovních akcích?","více odpovědí: Instagram / TikTok / Facebook / kamarádi / web / plakáty / škola / jiné",1],
+ ["Sleduješ USK na sociálních sítích?","ano / ne"],
+ ["Co by tě nejvíc přimělo přijít na zápas?","více odpovědí: studentská sleva / vstupenka pro dva / doprovodný program nebo afterparty / hráčky na sítích / pozvání od kamaráda / soutěž o vstupenky / jiné",1],
+ ["Kolik bys maximálně dal(a) za vstupenku?","0 Kč / do 100 Kč / 100–200 Kč / víc"],
+ ["Jak pravděpodobně bys přišel/přišla na zápas, kdyby tě zaujala kampaň?","škála 1–5"],
+ ["Chceš něco dodat?","volný text"]
+];
+const R=[
+ "Kdo v klubu řídí marketing a sociální sítě a kolik lidí se tomu věnuje?",
+ "Jaká byla průměrná návštěvnost domácích zápasů v této a minulé sezóně? Liší se liga a Evropská liga?",
+ "Jaké skupiny diváků dnes na zápasy chodí nejvíc?",
+ "Koho byste na zápasy chtěli dostat a nedaří se to?",
+ "Jak dnes zápasy propagujete: kanály, s jakým předstihem, kdo to dělá?",
+ "Co jste už zkoušeli (akce, slevy, spolupráce) a jak to fungovalo?",
+ "Jaké jsou ceny vstupenek a máte studentské nebo skupinové slevy?",
+ "Jaký rozpočet máte na marketing zápasů, aspoň řádově?",
+ "Co vidíte jako největší překážku vyšší návštěvnosti?",
+ "Byli byste otevření kampani zaměřené na studenty a mladé Pražany? Co by pro vás bylo nereálné?"
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+$("qList").innerHTML=Q.map(q=>`<li class="${q[2]?"key":""}">${esc(q[0])}<span class="a">${esc(q[1])}</span></li>`).join("");
+$("rList").innerHTML=R.map(r=>`<li>${esc(r)}</li>`).join("");
+const copy=(btn,txt)=>{navigator.clipboard.writeText(txt).then(()=>{const o=btn.textContent;btn.textContent="Zkopírováno";setTimeout(()=>btn.textContent=o,1600)}).catch(()=>{btn.textContent="Kopírování nejde, označ text ručně"})};
+$("cpQ").addEventListener("click",e=>copy(e.currentTarget,Q.map((q,i)=>`${i+1}. ${q[0]}\n   ${q[1]}`).join("\n")));
+$("cpS").addEventListener("click",e=>copy(e.currentTarget,$("furl").textContent.trim()));
+$("cpR").addEventListener("click",e=>copy(e.currentTarget,R.map((r,i)=>`${i+1}. ${r}`).join("\n")));
+}
+</script>
+</body>
+</html>
